@@ -133,7 +133,7 @@ const config = {
             ],
           },
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} ACE WIKI, ACE - Uganda.`,
+        copyright: `<p style="max-width: 900px; margin: 0 auto 1rem; font-size: 0.85rem;">Development of this wiki was supported by the Fogarty International Center of the National Institutes of Health under award number G11TW013072. The content is solely the responsibility of the authors and does not necessarily represent the official views of the National Institutes of Health.</p>Copyright © ${new Date().getFullYear()} ACE WIKI, ACE - Uganda.`,
       },
       prism: {
         theme: prismThemes.github,

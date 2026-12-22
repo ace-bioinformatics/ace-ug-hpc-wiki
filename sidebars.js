@@ -86,6 +86,11 @@ const sidebars = {
           id: 'good-conduct/file-transfers',
           label: 'File Transfer Guide',
         },
+        {
+          type: 'doc',
+          id: 'good-conduct/user-policies',
+          label: 'User Policy',
+        },
       ],
     },
     {

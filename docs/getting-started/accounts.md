@@ -50,7 +50,7 @@ The support team will maintain a folder to store all signed copies of the policy
 
 When publishing research that used ACE HPC resources, please include this acknowledgment:
 
-> *"Computational analysis was performed using the High Performance Computing cluster at the African Centre of Excellence in Bioinformatics and Data Intensive Sciences (ACE), Makerere University, Uganda. URL: https://ace.ac.ug"*
+> "Portions of this research were conducted with high performance computing resources provided by the African Centres of Excellence in Bioinformatics and Data Intensive Sciences (https://ace.ac.ug)"
 
 ---
 
